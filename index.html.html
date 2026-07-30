@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GT10 Multimarcas | Mercedes-Benz Sprinter 415 CDI 2017 - 20 Lugares</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            blue: '#0F2C59',
+                            sky: '#0066FF',
+                            whatsapp: '#25D366',
+                            whatsappHover: '#1EBE5D',
+                            accent: '#FFB800',
+                            dark: '#0B132B'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glow-whatsapp {
+            box-shadow: 0 0 25px rgba(37, 211, 102, 0.4);
+        }
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased selection:bg-brand-sky selection:text-white">
+
+    <script>
+        // CONFIGURAÇÕES DO WHATSAPP
+        const WHATSAPP_NUMBER = "55419984746375"; 
+        const DEFAULT_MESSAGE = "Olá! Vi a Sprinter 415 (2017) no site. Gostaria de entender mais sobre as condições de compra e documentação.";
+
+        function getWhatsAppLink(customMsg) {
+            const text = encodeURIComponent(customMsg || DEFAULT_MESSAGE);
+            return `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+        }
+
+        function openWhatsApp(customMsg) {
+            window.open(getWhatsAppLink(customMsg), '_blank');
+        }
+    </script>
+
+    <!-- HEADER DE CONSULTORIA & AUTORIDADE -->
+    <header class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <img src="LOGO GT10.jpg" alt="GT10 Multimarcas" class="h-12 sm:h-14 w-auto object-contain" onerror="this.onerror=null; this.src='https://placehold.co/200x80/000000/ffffff?text=GT10+MULTIMARCAS';">
+            </div>
+
+            <!-- Header Quick Info & CTA -->
+            <div class="flex items-center space-x-4">
+                <div class="hidden md:flex flex-col text-right">
+                    <span class="text-xs text-slate-400">Atendimento Consultivo</span>
+                    <span class="text-sm font-bold text-emerald-400 flex items-center justify-end gap-1">
+                        <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span> Especialista Online
+                    </span>
+                </div>
+                <button onclick="openWhatsApp('Olá! Quero tirar dúvidas sobre a Sprinter 2017 com o especialista.')" 
+                        class="bg-brand-whatsapp hover:bg-brand-whatsappHover text-white font-bold py-2.5 px-5 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg flex items-center space-x-2 text-sm sm:text-base">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span class="hidden sm:inline">Falar com Especialista</span>
+                    <span class="sm:hidden">WhatsApp</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (TOM SÁBIO + PRESTATIVO) -->
+    <section class="relative bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 py-12 lg:py-20 overflow-hidden border-b border-slate-800">
+        <div class="absolute inset-0 bg-grid-pattern opacity-30"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-8 items-center">
+                
+                <!-- Hero Left Column -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-xs sm:text-sm font-semibold text-emerald-400">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Vistoriada, Documentação 100% Checada & Sem Enrolação
+                    </div>
+                    
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white leading-tight tracking-tight">
+                        Mercedes-Benz Sprinter 415 CDI <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-sky to-cyan-400">2017</span>
+                    </h1>
+
+                    <p class="text-lg text-slate-300 leading-relaxed font-normal">
+                        Sua ferramenta de trabalho pronta para rodar. <strong class="text-white">20 lugares confortáveis</strong>, mecânica rigorosamente revisada e suporte completo no processo de transferência e financiamento.
+                    </p>
+
+                    <!-- Key Badges Grid -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+                        <div class="bg-slate-800/80 backdrop-blur border border-slate-700/60 p-3.5 rounded-xl">
+                            <span class="block text-xs text-slate-400 font-medium">Quilometragem</span>
+                            <span class="text-lg font-bold text-emerald-400 flex items-center gap-2">
+                                <i class="fa-solid fa-gauge-high text-brand-sky"></i> 303.000 KM
+                            </span>
+                        </div>
+                        <div class="bg-slate-800/80 backdrop-blur border border-slate-700/60 p-3.5 rounded-xl">
+                            <span class="block text-xs text-slate-400 font-medium">Capacidade & Estofamento</span>
+                            <span class="text-lg font-bold text-white flex items-center gap-2">
+                                <i class="fa-solid fa-users text-brand-sky"></i> 20L Marticar
+                            </span>
+                        </div>
+                        <div class="bg-slate-800/80 backdrop-blur border border-slate-700/60 p-3.5 rounded-xl">
+                            <span class="block text-xs text-slate-400 font-medium">Pneus</span>
+                            <span class="text-lg font-bold text-white flex items-center gap-2">
+                                <i class="fa-solid fa-circle-dot text-brand-sky"></i> 4 Michelin Novos
+                            </span>
+                        </div>
+                        <div class="bg-slate-800/80 backdrop-blur border border-slate-700/60 p-3.5 rounded-xl">
+                            <span class="block text-xs text-slate-400 font-medium">Status Mecânico</span>
+                            <span class="text-lg font-bold text-emerald-400 flex items-center gap-2">
+                                <i class="fa-solid fa-wrench"></i> 100% Revisada
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Highlight Badges Box (Prestativo) -->
+                    <div class="bg-slate-800/90 p-4 rounded-2xl border border-slate-700 flex flex-wrap gap-4 items-center justify-between">
+                        <div class="space-y-1">
+                            <div class="text-xs uppercase font-bold tracking-wider text-brand-sky">Revisão Mecânica Geral Efetuada</div>
+                            <div class="text-sm sm:text-base font-semibold text-slate-200 flex flex-wrap gap-3">
+                                <span><i class="fa-solid fa-check text-emerald-400 mr-1"></i> Motor & Câmbio</span>
+                                <span>•</span>
+                                <span><i class="fa-solid fa-check text-emerald-400 mr-1"></i> Diferencial & Freios</span>
+                                <span>•</span>
+                                <span><i class="fa-solid fa-couch text-brand-accent mr-1"></i> Sofá Cama + Sofisticação Marticar</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Main Hero CTA Button -->
+                    <div class="pt-2">
+                        <button onclick="openWhatsApp('Olá! Quero negociar a Sprinter 2017 de 20 lugares com transparência.')" 
+                                class="w-full sm:w-auto bg-brand-whatsapp hover:bg-brand-whatsappHover text-white text-lg font-bold py-4 px-8 rounded-2xl transition-all duration-300 shadow-xl glow-whatsapp flex items-center justify-center space-x-3 transform hover:-translate-y-1">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>FALAR DIRETO COM QUEM ENTENDE DE UTILITÁRIOS</span>
+                        </button>
+                        <p class="text-xs text-slate-400 text-center sm:text-left mt-2">
+                            <i class="fa-solid fa-user-shield text-emerald-400 mr-1"></i> Resposta rápida, sem pressão e com orientação clara.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Hero Right Column (Main Image Card) -->
+                <div class="lg:col-span-5">
+                    <div class="relative group">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-brand-sky to-emerald-500 rounded-3xl blur opacity-30 group-hover:opacity-50 transition duration-500"></div>
+                        
+                        <div class="relative bg-slate-800 rounded-3xl overflow-hidden border border-slate-700 shadow-2xl">
+                            <img id="mainHeroImage" 
+                                 src="IMG_0182.jpg" 
+                                 alt="Mercedes Sprinter 415 CDI 2017" 
+                                 class="w-full h-72 sm:h-96 object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                                 onerror="this.src='https://placehold.co/800x600/1e293b/ffffff?text=Sprinter+415+CDI+2017'">
+                            
+                            <div class="absolute top-4 left-4 bg-slate-900/90 backdrop-blur-md px-3 py-1.5 rounded-lg border border-slate-700 text-xs font-bold text-white flex items-center gap-1.5">
+                                <i class="fa-solid fa-camera text-brand-sky"></i>
+                                Veículo Real & Verificado
+                            </div>
+
+                            <div class="p-6 bg-slate-800 border-t border-slate-700/80">
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-2 gap-1">
+                                    <span class="text-sm font-semibold text-slate-400">Valor de Venda Transparente:</span>
+                                    <span class="text-3xl sm:text-4xl font-black text-emerald-400 tracking-tight">R$ 230.000,00</span>
+                                </div>
+                                <p class="text-xs text-slate-400 mb-4">Sem taxas escondidas. Orientação total no financiamento e na transferência.</p>
+                                
+                                <button onclick="openWhatsApp('Olá! Gostaria de negociar a Sprinter 2017 anunciada por R$ 230.000,00.')" class="w-full bg-brand-whatsapp hover:bg-brand-whatsappHover text-white font-bold py-3 px-4 rounded-xl transition duration-200 flex items-center justify-center space-x-2 text-sm shadow-md">
+                                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                                    <span>Negociar via WhatsApp Agora</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 1: DIFERENCIAIS DE SABEDORIA E SUPORTE (SAPIENTE + PRESTATIVO) -->
+    <section class="py-16 bg-slate-950 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-brand-sky font-bold text-sm tracking-widest uppercase">Segurança e Honestidade</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-1">Por que negociar seu utilitário conosco?</h2>
+                <p class="text-slate-400 mt-2 text-sm sm:text-base">Combinamos experiência técnica em utilitários com suporte prático para você não ter surpresas na compra.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Pilar 1: Conhecimento Técnico -->
+                <div class="bg-slate-900 border border-slate-800 hover:border-brand-sky/60 p-6 rounded-2xl transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-sky/10 border border-brand-sky/30 rounded-xl flex items-center justify-center text-brand-sky mb-4 text-xl font-bold">
+                            <i class="fa-solid fa-microscope"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Checagem Rigorosa</h3>
+                        <p class="text-slate-400 text-sm mb-4 leading-relaxed">
+                            Avaliamos mecânica, sistema de ar-condicionado, suspensão e estofamento para garantir um veículo 100% confiável.
+                        </p>
+                    </div>
+                    <span class="text-xs font-semibold text-brand-sky flex items-center gap-1">
+                        <i class="fa-solid fa-check"></i> Sem vícios ocultos
+                    </span>
+                </div>
+
+                <!-- Pilar 2: Documentação Descomplicada -->
+                <div class="bg-slate-900 border border-slate-800 hover:border-emerald-500/60 p-6 rounded-2xl transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-emerald-500/10 border border-emerald-500/30 rounded-xl flex items-center justify-center text-emerald-400 mb-4 text-xl font-bold">
+                            <i class="fa-solid fa-file-signature"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Suporte em Documentação</h3>
+                        <p class="text-slate-400 text-sm mb-4 leading-relaxed">
+                            Orientação completa para transferência no Detran, histórico limpo e agilidade para que você comece a trabalhar rápido.
+                        </p>
+                    </div>
+                    <span class="text-xs font-semibold text-emerald-400 flex items-center gap-1">
+                        <i class="fa-solid fa-check"></i> Transferência sem dor de cabeça
+                    </span>
+                </div>
+
+                <!-- Pilar 3: Troca e Financiamento Humanizados -->
+                <div class="bg-slate-900 border border-slate-800 hover:border-amber-500/60 p-6 rounded-2xl transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-amber-500/10 border border-amber-500/30 rounded-xl flex items-center justify-center text-amber-400 mb-4 text-xl font-bold">
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Atendimento Atencioso</h3>
+                        <p class="text-slate-400 text-sm mb-4 leading-relaxed">
+                            Avaliamos o seu seminovo com preço justo de mercado e buscamos a melhor opção de financiamento para o seu bolso.
+                        </p>
+                    </div>
+                    <span class="text-xs font-semibold text-amber-400 flex items-center gap-1">
+                        <i class="fa-solid fa-check"></i> Negociação transparente
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: GALERIA DE FOTOS INTERATIVA -->
+    <section class="py-16 bg-slate-900 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+                <div>
+                    <span class="text-brand-sky font-bold text-sm tracking-widest uppercase">Inspeção Visual</span>
+                    <h2 class="text-3xl font-extrabold text-white mt-1">Galeria de Imagens Detalhada</h2>
+                </div>
+                <p class="text-slate-400 text-sm mt-2 md:mt-0">Clique em qualquer foto para ampliar e checar a conservação real.</p>
+            </div>
+
+            <!-- Grid de Fotos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="photoGallery">
+                <div class="group relative bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 aspect-video sm:aspect-square cursor-pointer" onclick="openLightbox(0)">
+                    <img src="IMG_0182.jpg" alt="Vista Frontal Exterior" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4">
+                        <span class="text-xs font-semibold text-white"><i class="fa-solid fa-magnifying-glass-plus mr-1"></i> Frente / Lataria</span>
+                    </div>
+                </div>
+
+                <div class="group relative bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 aspect-video sm:aspect-square cursor-pointer" onclick="openLightbox(1)">
+                    <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80" alt="Lateral Veículo" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4">
+                        <span class="text-xs font-semibold text-white"><i class="fa-solid fa-magnifying-glass-plus mr-1"></i> Alinhamento e Pneus</span>
+                    </div>
+                </div>
+
+                <div class="group relative bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 aspect-video sm:aspect-square cursor-pointer" onclick="openLightbox(2)">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Bancos e Espaço Interno 20 Lugares" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4">
+                        <span class="text-xs font-semibold text-white"><i class="fa-solid fa-magnifying-glass-plus mr-1"></i> 20 Bancos Reclináveis</span>
+                    </div>
+                </div>
+
+                <div class="group relative bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 aspect-video sm:aspect-square cursor-pointer" onclick="openLightbox(3)">
+                    <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=800&q=80" alt="Painel do Motorista" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4">
+                        <span class="text-xs font-semibold text-white"><i class="fa-solid fa-magnifying-glass-plus mr-1"></i> Painel e Instrumentos</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-slate-800/80 border border-slate-700 p-4 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center space-x-3 text-center sm:text-left">
+                    <div class="bg-emerald-500/10 p-2.5 rounded-xl text-emerald-400">
+                        <i class="fa-solid fa-video text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-white text-sm">Quer um vídeo focado nos detalhes que você desejar?</p>
+                        <p class="text-xs text-slate-400">Gravamos o funcionamento do ar, motor ou estofamento sob demanda.</p>
+                    </div>
+                </div>
+                <button onclick="openWhatsApp('Olá! Gostaria de um vídeo gravado demonstrando detalhes específicos da Sprinter 2017.')" class="whitespace-nowrap bg-brand-whatsapp hover:bg-brand-whatsappHover text-white font-bold py-2.5 px-6 rounded-xl transition text-sm flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Pedir Vídeo Personalizado</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden flex flex-col items-center justify-center p-4">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white text-3xl hover:text-slate-400">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <img id="lightboxImg" src="" alt="Ampliada" class="max-w-full max-h-[80vh] rounded-xl object-contain shadow-2xl">
+        <p id="lightboxCaption" class="text-white text-sm mt-4 font-semibold"></p>
+    </div>
+
+    <!-- SECTION 3: FICHA TÉCNICA E CHECKLIST DE PROCEDÊNCIA -->
+    <section class="py-16 bg-slate-950 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-brand-sky font-bold text-sm tracking-widest uppercase">Clareza & Especificações</span>
+                <h2 class="text-3xl font-extrabold text-white mt-1">Ficha Técnica e Diagnóstico do Veículo</h2>
+                <p class="text-slate-400 text-sm mt-2">Tudo o que você precisa saber antes de investir na sua frota.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Ficha Técnica -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                    <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-sliders text-brand-sky"></i> Especificações & Histórico
+                    </h3>
+                    <ul class="space-y-3.5 text-sm">
+                        <li class="flex justify-between py-2 border-b border-slate-800 text-slate-300">
+                            <span class="text-slate-400">Modelo:</span>
+                            <span class="font-bold text-white">Mercedes-Benz Sprinter 415 CDI</span>
+                        </li>
+                        <li class="flex justify-between py-2 border-b border-slate-800 text-slate-300">
+                            <span class="text-slate-400">Ano de Fabricação/Modelo:</span>
+                            <span class="font-bold text-white">2017 / 2017</span>
+                        </li>
+                        <li class="flex justify-between py-2 border-b border-slate-800 text-slate-300">
+                            <span class="text-slate-400">Quilometragem Original:</span>
+                            <span class="font-bold text-emerald-400">303.000 KM</span>
+                        </li>
+                        <li class="flex justify-between py-2 border-b border-slate-800 text-slate-300">
+                            <span class="text-slate-400">Transformação / Bancada:</span>
+                            <span class="font-bold text-white">20 Lugares Marticar + Sofá Cama</span>
+                        </li>
+                        <li class="flex justify-between py-2 border-b border-slate-800 text-slate-300">
+                            <span class="text-slate-400">Pneus:</span>
+                            <span class="font-bold text-emerald-400">4 Pneus Michelin Agilis Novos</span>
+                        </li>
+                        <li class="flex justify-between py-2 border-b border-slate-800 text-slate-300">
+                            <span class="text-slate-400">Revisão Mecânica:</span>
+                            <span class="font-bold text-emerald-400">Motor, Câmbio, Diferencial e Freios OK</span>
+                        </li>
+                        <li class="flex justify-between py-2 text-slate-300">
+                            <span class="text-slate-400">Situação Cadastral:</span>
+                            <span class="font-bold text-emerald-400">Livre para Transferência Imediata</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Checklist de Equipamentos e Conforto -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+                            <i class="fa-solid fa-list-check text-emerald-400"></i> Opcionais e Itens de Conforto
+                        </h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                            <div class="bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 flex items-center gap-2.5 text-slate-200">
+                                <i class="fa-solid fa-couch text-brand-sky"></i> 20 Lugares Marticar
+                            </div>
+                            <div class="bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 flex items-center gap-2.5 text-slate-200">
+                                <i class="fa-solid fa-bed text-amber-400"></i> Sofá Cama Reclinável
+                            </div>
+                            <div class="bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 flex items-center gap-2.5 text-slate-200">
+                                <i class="fa-solid fa-door-open text-emerald-400"></i> Porta Automática
+                            </div>
+                            <div class="bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 flex items-center gap-2.5 text-slate-200">
+                                <i class="fa-solid fa-circle-dot text-brand-sky"></i> 4 Pneus Michelin Agilis Novos
+                            </div>
+                            <div class="bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 flex items-center gap-2.5 text-slate-200">
+                                <i class="fa-solid fa-screwdriver-wrench text-emerald-400"></i> Revisão Motor, Câmbio, Dif. e Freios
+                            </div>
+                            <div class="bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 flex items-center gap-2.5 text-slate-200">
+                                <i class="fa-solid fa-suitcase-rolling text-brand-sky"></i> Porta-Malas Elevado
+                            </div>
+                            <div class="bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 flex items-center gap-2.5 text-slate-200">
+                                <i class="fa-solid fa-lightbulb text-amber-400"></i> Bagageiro c/ Luz de Leitura
+                            </div>
+                            <div class="bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 flex items-center gap-2.5 text-slate-200">
+                                <i class="fa-solid fa-scroll text-slate-300"></i> Cortinas Individuais
+                            </div>
+                            <div class="bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 flex items-center gap-2.5 text-slate-200">
+                                <i class="fa-solid fa-plug text-emerald-400"></i> Tomadas / Carregador Celular
+                            </div>
+                            <div class="bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 flex items-center gap-2.5 text-slate-200">
+                                <i class="fa-solid fa-tv text-brand-sky"></i> Central Multimídia + TV
+                            </div>
+                            <div class="bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 flex items-center gap-2.5 text-slate-200">
+                                <i class="fa-solid fa-bolt text-amber-400"></i> Inversor de Energia
+                            </div>
+                            <div class="bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 flex items-center gap-2.5 text-slate-200">
+                                <i class="fa-solid fa-compact-disc text-brand-sky"></i> Som Coaxial, Módulo & Subwoofer
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6">
+                        <button onclick="openWhatsApp('Olá! Gostaria de consultar a vistoria completa da Sprinter 2017 (303.000 KM / Marticar).')" class="w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-4 rounded-xl transition flex items-center justify-center space-x-2 text-sm border border-slate-700">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i>
+                            <span>Consultar Documentação e Vistoria no WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: SIMULADOR INTERATIVO DE FINANCIAMENTO -->
+    <section class="py-16 bg-slate-900 border-b border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-slate-900 to-slate-800 border border-slate-700 p-6 sm:p-10 rounded-3xl shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-brand-sky/10 rounded-full blur-3xl"></div>
+
+                <div class="text-center mb-8">
+                    <span class="bg-emerald-500/10 text-emerald-400 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider border border-emerald-500/20">
+                        Orientação Financeira
+                    </span>
+                    <h2 class="text-2xl sm:text-4xl font-black text-white mt-3">Simulador de Investimento</h2>
+                    <p class="text-slate-400 text-sm mt-1">Calcule uma estimativa de parcela para o seu faturamento mensal.</p>
+                </div>
+
+                <!-- Formulário de Simulação -->
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-2">
+                            <span class="text-slate-300">Estimativa de Entrada:</span>
+                            <span class="text-emerald-400 font-bold" id="entryValText">R$ 30.000</span>
+                        </div>
+                        <input type="range" id="entryInput" min="10000" max="100000" step="5000" value="30000" class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-emerald-500" oninput="updateFinancing()">
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-2">
+                            <span class="text-slate-300">Prazo Desejado:</span>
+                            <span class="text-brand-sky font-bold" id="monthsText">48 Meses</span>
+                        </div>
+                        <div class="grid grid-cols-4 gap-2">
+                            <button onclick="setMonths(12)" class="month-btn py-2 bg-slate-800 text-slate-300 rounded-xl border border-slate-700 hover:border-brand-sky text-sm font-bold">12x</button>
+                            <button onclick="setMonths(24)" class="month-btn py-2 bg-slate-800 text-slate-300 rounded-xl border border-slate-700 hover:border-brand-sky text-sm font-bold">24x</button>
+                            <button onclick="setMonths(36)" class="month-btn py-2 bg-slate-800 text-slate-300 rounded-xl border border-slate-700 hover:border-brand-sky text-sm font-bold">36x</button>
+                            <button onclick="setMonths(48)" class="month-btn py-2 bg-brand-sky text-white rounded-xl border border-brand-sky text-sm font-bold">48x</button>
+                            <button onclick="setMonths(60)" class="month-btn col-span-4 py-2.5 bg-slate-800 text-emerald-400 rounded-xl border border-emerald-500/40 hover:bg-emerald-500/10 text-sm font-extrabold tracking-wide uppercase">
+                                <i class="fa-solid fa-bolt mr-1"></i> Plano Alongado em 60x
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Resultado da Simulação -->
+                    <div class="bg-slate-950/80 p-5 rounded-2xl border border-slate-800 text-center">
+                        <span class="text-xs text-slate-400 uppercase tracking-widest block font-medium">Estimativa da Parcela Mensal</span>
+                        <span class="text-3xl sm:text-4xl font-black text-emerald-400 block mt-1" id="installmentText">R$ 2.450 / mês</span>
+                        <span class="text-[11px] text-slate-500 block mt-1">*Valores aproximados. Analisamos com atenção as opções para seu CPF ou CNPJ.</span>
+                    </div>
+
+                    <!-- CTA Financiamento -->
+                    <button onclick="sendSimulationWhatsApp()" class="w-full bg-brand-whatsapp hover:bg-brand-whatsappHover text-white text-base font-bold py-4 px-6 rounded-2xl transition duration-300 shadow-xl glow-whatsapp flex items-center justify-center space-x-3">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <span>SOLICITAR ANÁLISE SEM COMPROMISSO</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: PERGUNTAS FREQUENTES (TRANSPARÊNCIA TOTAL) -->
+    <section class="py-16 bg-slate-950 border-b border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="text-brand-sky font-bold text-sm tracking-widest uppercase">Sem Segredos</span>
+                <h2 class="text-3xl font-extrabold text-white mt-1">Dúvidas Frequentes Respondidas</h2>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 cursor-pointer" onclick="toggleFaq('faq1')">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-bold text-white text-base sm:text-lg">Como funciona o processo de avaliação do meu veículo na troca?</h3>
+                        <i class="fa-solid fa-chevron-down text-brand-sky transition-transform" id="faq1-icon"></i>
+                    </div>
+                    <p id="faq1" class="hidden text-slate-400 text-sm mt-3 leading-relaxed border-t border-slate-800 pt-3">
+                        Avaliamos seu carro de passeio ou utilitário com base na cotação justa de mercado e no estado de conservação. Basta enviar fotos e detalhes pelo WhatsApp para iniciarmos.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 cursor-pointer" onclick="toggleFaq('faq2')">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-bold text-white text-base sm:text-lg">Como garantem a regularidade da documentação?</h3>
+                        <i class="fa-solid fa-chevron-down text-brand-sky transition-transform" id="faq2-icon"></i>
+                    </div>
+                    <p id="faq2" class="hidden text-slate-400 text-sm mt-3 leading-relaxed border-t border-slate-800 pt-3">
+                        Realizamos checagem completa de débitos, multas, restrições judiciais e histórico de sinistro/leilão. O veículo é entregue pronto para transferência imediata.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 cursor-pointer" onclick="toggleFaq('faq3')">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-bold text-white text-base sm:text-lg">Como faço para agendar uma visita ou test drive?</h3>
+                        <i class="fa-solid fa-chevron-down text-brand-sky transition-transform" id="faq3-icon"></i>
+                    </div>
+                    <p id="faq3" class="hidden text-slate-400 text-sm mt-3 leading-relaxed border-t border-slate-800 pt-3">
+                        Atendemos com hora marcada para dar atenção total e tirar todas as suas dúvidas com calma. Basta nos chamar no WhatsApp e combinar o melhor momento.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-8 text-center">
+                <p class="text-slate-400 text-sm mb-3">Possui outra dúvida técnica ou documental?</p>
+                <button onclick="openWhatsApp('Olá! Tenho uma dúvida sobre a Sprinter 2017 e a documentação.')" class="bg-slate-800 hover:bg-slate-700 text-emerald-400 font-bold py-2.5 px-6 rounded-full border border-slate-700 transition inline-flex items-center space-x-2 text-sm">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Conversar com o Especialista</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA BANNER -->
+    <section class="py-16 bg-gradient-to-r from-emerald-950 via-slate-900 to-slate-950 text-white relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10 space-y-6">
+            <span class="bg-emerald-500/20 text-emerald-400 text-xs font-extrabold px-4 py-1.5 rounded-full uppercase tracking-widest border border-emerald-500/30">
+                Parceria & Negócio Seguro
+            </span>
+            <h2 class="text-3xl sm:text-5xl font-black">Pronto para acelerar seu trabalho com confiança?</h2>
+            <p class="text-slate-300 max-w-2xl mx-auto text-base sm:text-lg">
+                Sprinter 415 CDI 20 Lugares em excelente estado de conservação. Vamos conversar sem compromisso sobre a melhor forma de fechar esse negócio.
+            </p>
+
+            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <button onclick="openWhatsApp('Olá! Quero negociar a Sprinter 415 (2017) agora mesmo!')" 
+                        class="w-full sm:w-auto bg-brand-whatsapp hover:bg-brand-whatsappHover text-white text-lg font-bold py-4 px-10 rounded-2xl transition duration-300 shadow-2xl glow-whatsapp flex items-center justify-center space-x-3 transform hover:scale-105">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>INICIAR NEGOCIAÇÃO COMPLETA NO WHATSAPP</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 py-8 border-t border-slate-800 text-slate-500 text-xs text-center">
+        <div class="max-w-7xl mx-auto px-4 space-y-3">
+            <div class="flex justify-center mb-2">
+                <img src="LOGO GT10.jpg" alt="GT10 Multimarcas" class="h-10 w-auto object-contain opacity-80 hover:opacity-100 transition" onerror="this.onerror=null; this.src='https://placehold.co/180x60/000000/ffffff?text=GT10+MULTIMARCAS';">
+            </div>
+            <p>© 2026 GT10 Multimarcas • Mercedes-Benz Sprinter 415 CDI 2017 (20 Lugares).</p>
+            <p>Atendimento consultivo com transparência em veículos de trabalho e regularização cadastral.</p>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button onclick="openWhatsApp('Olá! Gostaria de tirar dúvidas sobre a Sprinter 2017.')" 
+                class="bg-brand-whatsapp hover:bg-brand-whatsappHover text-white p-4 rounded-full shadow-2xl glow-whatsapp transition duration-300 flex items-center justify-center transform hover:scale-110 relative group">
+            <i class="fa-brands fa-whatsapp text-3xl"></i>
+            <span class="absolute right-full mr-3 bg-slate-900 text-white text-xs font-bold py-1.5 px-3 rounded-lg border border-slate-700 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-lg hidden sm:inline-block">
+                Tirar dúvidas no WhatsApp
+            </span>
+        </button>
+    </div>
+
+    <script>
+        // GALERIA LIGHTBOX
+        const images = [
+            { src: "IMG_0182.jpg", caption: "Vista Frontal Exterior - Mercedes Sprinter 415 CDI 2017" },
+            { src: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=1200&q=80", caption: "Vista Lateral - Conservação da Lataria e Pneus" },
+            { src: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80", caption: "Salão de Passageiros - 20 Lugares Reclináveis" },
+            { src: "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1200&q=80", caption: "Painel do Motorista e Comandos" }
+        ];
+
+        function openLightbox(index) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+            const lightboxCaption = document.getElementById('lightboxCaption');
+            
+            lightboxImg.src = images[index].src;
+            lightboxCaption.textContent = images[index].caption;
+            lightbox.classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.add('hidden');
+        }
+
+        // SIMULADOR DE FINANCIAMENTO
+        let selectedMonths = 48;
+
+        function setMonths(months) {
+            selectedMonths = months;
+            document.getElementById('monthsText').textContent = months + " Meses";
+            
+            const buttons = document.querySelectorAll('.month-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-brand-sky', 'text-white');
+                if(!btn.classList.contains('col-span-4')) {
+                    btn.classList.add('bg-slate-800', 'text-slate-300');
+                }
+            });
+            event.target.classList.remove('bg-slate-800', 'text-slate-300');
+            event.target.classList.add('bg-brand-sky', 'text-white');
+
+            updateFinancing();
+        }
+
+        function updateFinancing() {
+            const entryVal = parseInt(document.getElementById('entryInput').value);
+            document.getElementById('entryValText').textContent = "R$ " + entryVal.toLocaleString('pt-BR');
+
+            const estimatedTotalVehiclePrice = 230000;
+            const financedAmount = Math.max(10000, estimatedTotalVehiclePrice - entryVal);
+            const monthlyInterest = 0.0169;
+            
+            const installment = (financedAmount * (monthlyInterest * Math.pow(1 + monthlyInterest, selectedMonths))) / (Math.pow(1 + monthlyInterest, selectedMonths) - 1);
+            
+            document.getElementById('installmentText').textContent = "R$ " + Math.round(installment).toLocaleString('pt-BR') + " / mês";
+        }
+
+        function sendSimulationWhatsApp() {
+            const entryVal = parseInt(document.getElementById('entryInput').value).toLocaleString('pt-BR');
+            const msg = `Olá! Fiz uma simulação para a Sprinter 2017 (R$ 230.000,00): Entrada de R$ ${entryVal} em ${selectedMonths}x. Gostaria de analisar a aprovação de crédito com o especialista.`;
+            openWhatsApp(msg);
+        }
+
+        // FAQ ACCORDION
+        function toggleFaq(id) {
+            const content = document.getElementById(id);
+            const icon = document.getElementById(id + '-icon');
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+
+        updateFinancing();
+    </script>
+</body>
+</html>
